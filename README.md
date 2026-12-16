@@ -1,61 +1,84 @@
-![Hits](https://komarev.com/ghpvc/?username=anshcena&color=green)
+<div align="center">
 
-<h1 align="center">Hi 👋, I am Ansh Varun</h1>
-<a href="https://app.daily.dev/anshcena"><img src="https://api.daily.dev/devcards/9fba7d746e00432281cba6407fe5f0aa.png?r=yru" width="400" alt="ANSH VARUN's Dev Card"/></a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:5b2eff,100:00e5ff&height=230&section=header&text=Ansh%20Varun&fontSize=68&fontColor=ffffff&fontAlignY=36&desc=Web%20%E2%80%A2%20Mobile%20%E2%80%A2%20Desktop%20%E2%80%A2%20Automation&descAlignY=58&animation=fadeIn" width="100%" alt="Ansh Varun: web, mobile, desktop and automation"/>
 
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=22&duration=3000&pause=900&color=00E5FF&center=true&vCenter=true&width=700&lines=I+turn+business+problems+into+software;One+idea%2C+every+platform;Secure.+Simple.+Automated." alt="I turn business problems into software. One idea, every platform. Secure, simple, automated."/>
 
-### About Me
+[![Hire me](https://img.shields.io/badge/Start_a_project-5B2EFF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact.anshvarun@gmail.com)
+[![Portfolio](https://img.shields.io/badge/View_portfolio-00B8D4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://anshvarun.com/)
+![Profile views](https://komarev.com/ghpvc/?username=anshcena&color=5b2eff&style=for-the-badge&label=PROFILE+VIEWS)
 
-Passion about problem solving is what got me into code, being able to come up with creative solutions is what makes me stay.
-I like to build things!
-I'm happiest when I'm creating, learning, exploring and thinking about how to make things better.
+</div>
 
-I try helping ventures transforming their business to better performance, easy to operate, provide security and automate things.
-<h4>Click here to check my Github Stats</h4>
+---
+
+## 🚀 Your idea, engineered for what's next
+
+Problem solving got me into code. Finding creative solutions is why I stay.
+
+I help ventures **run better** by building software that is easy to operate, secure by design and automated wherever it counts. I'm happiest when I'm creating, learning and working out how to make things better.
+
+## ⚡ What I can build for you
+
+| | Service | What you get |
+|:-:|:--|:--|
+| 🌐 | **Web apps** | Fast, responsive products that grow with your business |
+| 📲 | **Progressive web apps** | An installable, app-like experience straight from the browser |
+| 📱 | **Android and iOS apps** | Reach both platforms with a cross-platform build |
+| 🖥️ | **Desktop apps** | Focused tools for the way your team works |
+| 🤖 | **Automation** | Less repetitive work, fewer manual errors |
+
+## 🧭 How we work together
+
+**1. Discover** your goals and bottlenecks → **2. Design** the simplest solution → **3. Build** in visible iterations → **4. Launch** and improve
+
+## 🛠️ Tech arsenal
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=react,angular,vue,nuxtjs,ts,js,html&theme=dark" alt="React, Angular, Vue, Nuxt, TypeScript, JavaScript, HTML5"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=firebase,npm,git,gitlab,raspberrypi&theme=dark" alt="Firebase, npm, Git, GitLab, Raspberry Pi"/>
+<br/><br/>
+<img src="https://img.shields.io/badge/Ionic-3880FF?style=for-the-badge&logo=ionic&logoColor=white" alt="Ionic"/>
+
+</div>
+
+## 📊 Mission control
+
+<div align="center">
+
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=anshcena&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics"/>
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=anshcena&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+
+<img src="https://streak-stats.demolab.com?user=anshcena&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+
 <details>
-   <summary>Here</summary>
-<h3 align="center">Github Trophy</h3>
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=anshcena&theme=onedark)](https://github.com/anshcena)
-
-
-[![Ansh's github stats](https://github-readme-stats.vercel.app/api?username=anshcena&show_icons=true&theme=dark)](https://github.com/anshcena/github-readme-stats)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=anshcena&layout=compact&show_icons=true&theme=dark)](https://github.com/anshcena/github-readme-stats)
-
+<summary><b>Open my daily.dev card</b></summary>
+<br/>
+<a href="https://app.daily.dev/anshcena"><img src="https://api.daily.dev/devcards/9fba7d746e00432281cba6407fe5f0aa.png?r=yru" width="320" alt="Ansh Varun's daily.dev card"/></a>
 </details>
 
-## Tech Stack
-<img alt="React" src="https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=white" /> <img alt="Ionic" src="https://img.shields.io/badge/-ionic-3880FF?style=flat&logo=Ionic&logoColor=white" /> <img alt="Nuxt" src="https://img.shields.io/badge/-nuxt-00C58E?style=flat&logo=Nuxt.js&logoColor=white" /> <img alt="angular" src="https://img.shields.io/badge/-Angular-DD0031?style=flat&logo=angular&logoColor=white" /> <img alt="TypeScript" src="https://img.shields.io/badge/-TypeScript-007ACC?style=flat&logo=typescript&logoColor=white" /> <img alt="Javascript" src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=JavaScript&logoColor=black" /> <img alt="Nuxt" src="https://img.shields.io/badge/-vue-4FC08D?style=flat&logo=Vue.js&logoColor=white" /> <img alt="npm" src="https://img.shields.io/badge/-NPM-CB3837?style=flat&logo=npm&logoColor=white" /> <img alt="html5" src="https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white" /> <img alt="git" src="https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white" /> <img alt="gitlab" src="https://img.shields.io/badge/-GitLab-404040?style=flat&logo=gitlab&logoColor=white" /> <img alt="Firebase" src="https://img.shields.io/badge/-Firebase-FFCA28?style=flat&logo=Firebase&logoColor=black" /> <img alt="RaspberryPi" src="https://img.shields.io/badge/-RaspberryPi-C51A4A?style=flat&logo=Raspberry%20Pi&logoColor=black" />
+</div>
 
-**I am Creating Web Apps | PWA | Desktop App | MultiPlatform APPs (Android-iOS)**
+## 🔥 100 Days of Code: completed
 
+I took on the challenge and finished it. [Explore the journey](https://github.com/anshcena/100DaysOfCode-Challenge).
 
-### 100DaysOfCode - Challenge [![Completed | 100DaysOfCode](https://img.shields.io/static/v1?label=Completed&message=100DaysOfCode&color=red)](https://twitter.com/anshcasm)
+## 🤝 Let's build something great
 
-- Checkout my [#100DaysOfCode Challenge](https://github.com/anshcena/100DaysOfCode-Challenge)
+Have a product to launch or a process to automate? Tell me about it.
 
-   [![Challenge | 100 Days of Code](https://img.shields.io/static/v1?label=Challenge&labelColor=384357&message=100%20Days%20of%20Code&color=00b4ee&style=for-the-badge&link=https://www.100daysofcode.com)](https://www.100daysofcode.com)
+<div align="center">
 
-   
-   
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact.anshvarun@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ansh-varun-147125107/)
+[![X](https://img.shields.io/badge/Follow-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/anshcasm)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/anshcena)
+[![Website](https://img.shields.io/badge/Website-5B2EFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://anshvarun.com/)
 
+**contact.anshvarun@gmail.com**
 
-## Know More about Me
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5ff,50:5b2eff,100:0f0c29&height=120&section=footer" width="100%" alt=""/>
 
-- Feel free to mail me at: <a href="mailto:contact.anshvarun@gmail.com">contact.anshvarun@gmail.com</a>
-
-<a href="https://twitter.com/anshcasm" target="_blank">
-  <img src="https://github.com/anshcena/anshcena/blob/master/twitter.png" width="50px" />
-</a>
-<a href="https://www.linkedin.com/in/ansh-varun-147125107/" target="_blank">
-  <img src="https://github.com/anshcena/anshcena/blob/master/linkedin.png" width="50px"/>
-</a>
-<a href="https://www.facebook.com/anshcena" target="_blank">
-  <img src="https://github.com/anshcena/anshcena/blob/master/facebook.png" width="50px"/>
-</a>
-<a href="https://anshvarun.com/" target="_blank">
-  <img src="https://github.com/anshcena/anshcena/blob/master/www.png" width="50px"/>
-</a>
- 
-
+</div>
